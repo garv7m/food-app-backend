@@ -1,0 +1,46 @@
+﻿export const ERROR_MESSAGES = {
+  EXISTING_USER: 'This username already exists',
+  EXISTING_ID: 'This id already exists',
+  INVALID_DETAILS: 'Invalid credentials',
+  REGISTRATION_SUCESS: 'User registered successfully',
+  NO_PRODUCT: 'Product not found',
+  EXTRA_PROPERTIES: 'Extra properties present',
+  MISSING_PROPERTIES: 'Enter all required fields',
+  JWT_UNDEFINED: 'JWT_KEY is not defined in .env file',
+  FIREBASE_KEY_UNDEFINED: 'Firebase key not defined in .env ',
+  NOT_LOGGED_IN: 'Please log in to access this route',
+  SESSION_INVALID: 'Session invalid or expired!',
+  UNEXPECTED_ERROR: 'Some unexpected error occured',
+  INVALID_NAME: 'Name must not be empty and contain no spaces',
+  INVALID_PASSWORD:
+    'Password must be at least 6 characters and contain no spaces',
+  INVALID_AGE: 'Age must be a positive integer',
+  INVALID_EMAIL: 'Invalid email format',
+  USER_NOT_FOUND: 'User not found',
+  EXISTING_EMAIL: 'User with this email already exists',
+  EXISTING_PHONE: 'User with this phone number already exists',
+  ID_REQUIRED: 'ID required',
+  SERVER_FAILED: 'Failed to start server',
+  VALIDATION_FAILED: 'Validation failed',
+  MISSING_ID: 'Id is missing',
+  BAD_REQUEST: 'Bad request format',
+  INTERNAL_SERVER: 'Internal server errror',
+  INVALID_ID: "Invalid User ID",
+  MONGO_URI_UNDEFINED: "MONGO_URI not defined in .env",
+  DB_CONNECTION_FAILED: 'Connection to db failed:',
+  EXPIRY_TIME_UNDEFINED: "Missing expiry time in environment variables"
+}
+
+export const SUCCESS_MESSAGES = {
+  REGISTRATION_SUCCESS: 'User registered successfully',
+  LOGIN_SUCCESS: 'User logged in successfully',
+  ORDER_PLACED: 'Order placed successfully',
+  PRODUCT_ADDED: 'Product added successfully',
+  USER_UPDATED: 'User updated',
+  USER_PARTIALLY_UPDATED: 'User partially updated',
+  USER_DELETED: 'User deleted',
+  CONNECTED_TO_DB: 'Connected to DB',
+  USER_RETRIEVED: 'User retrieved successfully',
+  USER_CREATED: 'User created successfully',
+  FAVOURITES_RETRIEVED: 'Favourites retrieved successfully'
+}
